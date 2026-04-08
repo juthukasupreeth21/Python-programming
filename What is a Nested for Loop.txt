@@ -1,0 +1,35 @@
+What is a Nested for Loop?
+A nested loop means having one loop inside another loop.
+In a nested for loop, the outer loop runs first, and for each iteration of the outer loop, the inner loop runs completely.
+
+General Syntax
+Python
+
+for outer_variable in outer_sequence:
+    for inner_variable in inner_sequence:
+        # Code block executed for each combination
+
+How It Works
+The outer loop starts and picks the first value.
+The inner loop runs completely for that outer loop value.
+Once the inner loop finishes, the outer loop moves to the next value.
+This continues until the outer loop finishes.
+
+
+Example:
+Printing a Pattern
+Python
+
+# Right-angled triangle pattern
+rows = 5
+for i in range(1, rows + 1):  # Outer loop for rows
+    for j in range(1, i + 1):  # Inner loop for columns
+        print("*", end=" ")
+    print()  # Move to the next line
+
+Output:
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
